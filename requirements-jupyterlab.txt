@@ -1,0 +1,5 @@
+-r baseline/requirements.txt
+-r twostage/requirements.txt
+jupyterlab
+ipykernel
+notebook

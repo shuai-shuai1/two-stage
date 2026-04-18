@@ -24,3 +24,19 @@ Outputs:
 - figures: `twostage/saved_figs/`
 - windows: `twostage/artifacts/windows/`
 - priors: `twostage/artifacts/priors/`
+
+## JupyterLab / OpenI dataset
+
+For the mounted dataset layout:
+
+- `/tmp/dataset/leida`
+
+use the JupyterLab workflow documented in [`../JUPYTERLAB.md`](../JUPYTERLAB.md).
+
+Quick start:
+
+```bash
+cd twostage
+bash scripts/prepare_openi_leida_artifacts.sh
+bash scripts/run_train_exact.sh
+```
